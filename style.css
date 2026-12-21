@@ -1,0 +1,23 @@
+:root {
+    --accent: #d68b28;
+    --footer: #e14848de;
+    --font-heading: "Montserrat", Arial, sans-serif;
+}
+
+header {
+    background: var(--accent);
+}
+
+footer {
+    background: var(--footer);
+}
+
+body {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    line-height: 1,5;
+}
+
+h1, h2, h3, .btn {
+  font-family: var(--font-heading);
+}
