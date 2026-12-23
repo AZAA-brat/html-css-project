@@ -1,15 +1,25 @@
 :root {
     --accent: #d68b28;
     --footer: #e14848de;
-    --muted: #32210a;
+    --muted: #ffe4c4;
+    --black: #000000;
     --font-heading: "Times New Roman", Arial, sans-serif;
 }
-
 header {
     background: var(--accent);
 }
 nav {
-    background: var(--accent);
+    background: var(--muted);
+    text-align: center;
+}
+.nav a {
+    color: var(--black);
+    text-decoration: none;
+    padding: 10px 16px;
+}
+
+.nav a:hover {
+    background-color: bisque;
 }
 main {
     background: var(--muted);
@@ -19,13 +29,16 @@ footer {
 }
 
 body {
-    font-family: var(--font-heading);
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
     line-height: 1,5;
     margin: 0;
     background-color: bisque;
 }
 
+* {
+    box-sizing: border-box;
+}
 
 h1, .btn {
   font-family: var(--font-heading);
