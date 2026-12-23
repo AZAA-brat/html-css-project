@@ -1,13 +1,19 @@
 :root {
     --accent: #d68b28;
     --footer: #e14848de;
-    --font-heading: "Montserrat", Arial, sans-serif;
+    --muted: #32210a;
+    --font-heading: "Times New Roman", Arial, sans-serif;
 }
 
 header {
     background: var(--accent);
 }
-
+nav {
+    background: var(--accent);
+}
+main {
+    background: var(--muted);
+}
 footer {
     background: var(--footer);
 }
@@ -16,8 +22,11 @@ body {
     font-family: var(--font-heading);
     font-size: 16px;
     line-height: 1,5;
+    margin: 0;
+    background-color: bisque;
 }
 
-h1, h2, h3, .btn {
+
+h1, .btn {
   font-family: var(--font-heading);
 }
